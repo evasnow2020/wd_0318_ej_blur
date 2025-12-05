@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style></style>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+      var x;
+      x = $(document);
+      x.ready(iniciar);
+      function iniciar() {
+        var x;
+        x = $("#usuario");
+        x.focus(enfocar);
+        x.blur(desenfocar);
+      }
+      function enfocar() {
+        var x = $("#usuario");
+        x.attr("value", "");
+      }
+      function desenfocar() {
+        var x = $("#usuario");
+        x.attr("value", "Introduce tu usuario");
+      }
+    </script>
+  </head>
+  <body>
+    <form action="#">
+      <input type="text" id="usuario" value="Introduce tu usuario" />
+      <input type="submit" />
+    </form>
+  </body>
+</html>
